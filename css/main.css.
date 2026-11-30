@@ -330,3 +330,50 @@ footer span {
     flex-direction: column;
   }
   }
+
+/* Admin panel */
+
+.archive-card label {
+  display: block;
+  margin: 20px 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.archive-card input {
+  width: 100%;
+  max-width: 280px;
+  padding: 13px 14px;
+  border: 1px solid #d8d0c4;
+  background: #f8f5ee;
+  color: #211f1b;
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+.archive-card input:focus {
+  border-color: #9d292b;
+}
+
+.archive-card button {
+  display: block;
+  margin-top: 18px;
+  padding: 13px 22px;
+  border: none;
+  background: #9d292b;
+  color: #fffdf8;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.archive-card button:hover {
+  background: #7e1e20;
+}
+
+#saveMessage {
+  margin-top: 14px;
+  font-size: 13px;
+}
