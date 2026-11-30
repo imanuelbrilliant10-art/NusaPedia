@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Administrasi — NusaPedia</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span>NusaPedia</span>
+    </a>
+
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="sejarah.html">Sejarah</a>
+      <a href="tokoh.html">Tokoh</a>
+      <a href="berita.html">Berita</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+
+    <section class="page-heading">
+      <p class="eyebrow">NUSAPEDIA · ADMINISTRASI</p>
+      <h1>Panel Admin</h1>
+      <p>
+        Area pengelolaan timeline dan arsip nasional.
+        Perubahan data hanya boleh dilakukan oleh pengelola.
+      </p>
+    </section>
+
+    <section class="archive-section">
+      <div class="section-heading">
+        <span>01 / TIMELINE</span>
+        <h2>Tahun aktif</h2>
+      </div>
+
+      <article class="archive-card">
+        <p class="eyebrow">PENGATURAN WAKTU</p>
+
+        <label for="timelineYear">Tahun timeline</label>
+
+        <input
+          id="timelineYear"
+          type="number"
+          min="1900"
+          max="2100"
+          value="1964"
+        >
+
+        <p>
+          Tahun ini menjadi acuan kronologi dan berita
+          dalam dunia roleplay.
+        </p>
+
+        <button type="button" id="saveYear">
+          Simpan Tahun
+        </button>
+
+        <p id="saveMessage" aria-live="polite"></p>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>NusaPedia — Panel Administrasi</span>
+    <span>Pengelolaan arsip nasional</span>
+  </footer>
+
+</body>
+</html>
